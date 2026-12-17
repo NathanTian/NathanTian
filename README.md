@@ -12,6 +12,7 @@ Hi, I'm Nathan. I fix bugs in open source projects and send the patches upstream
 | 项目 | 做什么 |
 |:--|:--|
 | [**FanBar**](https://github.com/NathanTian/FanBar)<br>macOS 菜单栏工具 · Swift | 风扇控制和系统监控，可以拖动曲线调转速<br>Fan control and system monitoring in the menu bar |
+| [**叶历 Dayleaf**](https://github.com/NathanTian/Dayleaf)<br>macOS 菜单栏日历 · Swift | 农历、节气、放假调休、日程和待办，带桌面小组件<br>Chinese calendar in the menu bar, with agenda and widgets |
 
 ## 搬过的砖 · Bricks laid
 
