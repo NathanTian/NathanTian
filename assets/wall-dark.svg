@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 302" role="img" aria-labelledby="t">
 <title id="t">NATHAN, built out of bricks</title>
-<style>.b{animation:lay .45s cubic-bezier(.5,0,.9,.6) backwards}@keyframes lay{from{transform:translateY(-70px);opacity:0}60%{opacity:1}}@media (prefers-reduced-motion:reduce){.b{animation:none}}text{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}</style>
+<style>.b{animation:lay .45s cubic-bezier(.5,0,.9,.6) backwards}@keyframes lay{from{transform:translateY(-70px);opacity:0}60%{opacity:1}}@media (prefers-reduced-motion:reduce){.b{animation:none}}</style>
 <rect class="b" x="76" y="233" width="13" height="12" rx="1.5" fill="#b94c33" style="animation-delay:0.00s"/>
 <rect class="b" x="91" y="233" width="13" height="12" rx="1.5" fill="#d66747" style="animation-delay:0.01s"/>
 <rect class="b" x="196" y="233" width="13" height="12" rx="1.5" fill="#cf5f45" style="animation-delay:0.02s"/>
@@ -280,6 +280,4 @@
 <rect class="b" x="976" y="51" width="28" height="12" rx="1.5" fill="#c9573b" style="animation-delay:2.58s"/>
 <rect class="b" x="1096" y="51" width="28" height="12" rx="1.5" fill="#f2b92e" style="animation-delay:3.40s"/>
 <rect x="75" y="249" width="1050" height="3" fill="#f0f6fc"/>
-<text x="75" y="292" font-size="28" font-weight="600" fill="#f0f6fc">臭搬砖的</text>
-<text x="1125" y="292" font-size="22" text-anchor="end" fill="#9198a1">one brick at a time</text>
 </svg>

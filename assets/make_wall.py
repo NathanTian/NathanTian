@@ -12,15 +12,15 @@ FONT = {  # 5 wide, 7 tall
     "T": ["11111", "00100", "00100", "00100", "00100", "00100", "00100"],
     "H": ["10001", "10001", "10001", "11111", "10001", "10001", "10001"],
 }
-W, H = 1200, 340
+W, H = 1200, 302
 U, R = 15, 14          # half-brick width, course height
 COURSES = 14
 TOP = 50
 THEMES = {
     "light": dict(bricks=["#b5482f", "#c25336", "#a94029", "#bb4d38"], last="#e0a100",
-                  text="#1f2328", muted="#59636e", line="#1f2328"),
+                  line="#1f2328"),
     "dark": dict(bricks=["#c9573b", "#d66747", "#b94c33", "#cf5f45"], last="#f2b92e",
-                 text="#f0f6fc", muted="#9198a1", line="#f0f6fc"),
+                 line="#f0f6fc"),
 }
 
 
@@ -53,7 +53,6 @@ def build(t):
         "<style>.b{animation:lay .45s cubic-bezier(.5,0,.9,.6) backwards}"
         "@keyframes lay{from{transform:translateY(-70px);opacity:0}60%{opacity:1}}"
         "@media (prefers-reduced-motion:reduce){.b{animation:none}}"
-        'text{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}'
         "</style>",
     ]
     for k, (c, r, n) in enumerate(laid):
@@ -62,11 +61,8 @@ def build(t):
         delay = 3.4 if last else k / len(laid) * 2.6
         out.append(f'<rect class="b" x="{x0 + c * U + 1:g}" y="{TOP + r * R + 1}" width="{n * U - 2}" '
                    f'height="{R - 2}" rx="1.5" fill="{fill}" style="animation-delay:{delay:.2f}s"/>')
-    right = W - x0
     out += [
         f'<rect x="{x0:g}" y="{ground + 3}" width="{W - 2 * x0:g}" height="3" fill="{t["line"]}"/>',
-        f'<text x="{x0:g}" y="{ground + 46}" font-size="28" font-weight="600" fill="{t["text"]}">臭搬砖的</text>',
-        f'<text x="{right:g}" y="{ground + 46}" font-size="22" text-anchor="end" fill="{t["muted"]}">one brick at a time</text>',
         "</svg>",
     ]
     return "\n".join(out) + "\n"
